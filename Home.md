@@ -1,3 +1,3 @@
 New Homes:
-* [EN iBot Wiki](https://github.com/SuNflOw1991/iBot-Wiki-EN/wiki)
-* [DE iBot Wiki](https://github.com/SuNflOw1991/iBot-Wiki-DE/wiki)
+* [EN LunaBot Wiki](https://github.com/LunaTTvBot/iBot-Wiki-EN/wiki)
+* [DE LunaBot Wiki](https://github.com/LunaTTvBot/iBot-Wiki-DE/wiki)
